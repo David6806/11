@@ -1,12 +1,2 @@
-翡翠台,https://aktv.top/AKTV/live/aktv/null/AKTV.m3u8
-无线新闻台,http://aktv.top/AKTV/live/aktv/null-1/AKTV.m3u8
-珠江台,https://php.17186.eu.org/gdtv/web/gdzj.m3u8
-CCTV5,http://39.134.136.161:6610/000000001000/reallive-cctv5/index.m3u8?livemode=1&stbId=10&channel-id=ystenlive&Contentid=reallive-cctv5
-CCTV5,CCTV5,http://jxcbn.ws-cdn.gitv.tv/hls/CCTV5_HD/index.m3u8?gMac=unknown&livodToken=3372ee&2024奥运
-CCTV5+,http://39.134.136.161:6610/000000001000/reallive-cctv5plus/index.m3u8?livemode=1&stbId=10&channel-id=ystenlive&Contentid=reallive-cctv5plus
-CCTV5+,http://jxcbn.ws-cdn.gitv.tv/hls/CCTV5+HD/index.m3u8?gMac=unknown&livodToken=3372ee
-CCTV16,http://59.172.144.73:1234/rtp/239.69.1.247:11124
-CCTV16,http://jxcbn.ws-cdn.gitv.tv/hls/CCTV16HD/index.m3u8?gMac=unknown&livodToken=3372ee
-博斯迷力,http://litv.zapi.us.kg/?id=litv-longturn09
-博斯网球, http://litv.zapi.us.kg/?id=litv-longturn04
+战车,https://5e1c00f356045602af71e44159cf85fe.r2.cloudflarestorage.com/vicmm/%E7%8C%9B%E8%99%8E%E6%88%98%E8%BD%A6.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261128T153934Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86396&X-Amz-Credential=c764dad61d8bb0760fbd516b3adf602f%2F20261128%2Fwnam%2Fs3%2Faws4_request&X-Amz-Signature=8eb2d690b0115e66b9ce936d335cee7924a60f07516f41458532ee79e38e79c1
 
