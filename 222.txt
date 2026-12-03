@@ -1,2 +1,2 @@
-战车,https://5e1c00f356045602af71e44159cf85fe.r2.cloudflarestorage.com/vicmm/%E7%8C%9B%E8%99%8E%E6%88%98%E8%BD%A6.mp4?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261128T153934Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86396&X-Amz-Credential=c764dad61d8bb0760fbd516b3adf602f%2F20261128%2Fwnam%2Fs3%2Faws4_request&X-Amz-Signature=8eb2d690b0115e66b9ce936d335cee7924a60f07516f41458532ee79e38e79c1
-西班牙V英格兰,https://vic.680910.xyz/Spain%20vs%20England%2015.11.2026/index.m3u8
+角斗士,https://vic.680910.xyz/uploads/%E8%A7%92%E6%96%97%E5%A3%AB2/video.m3u8
+欧冠阿森纳V多特梦特,https://vic.680910.xyz/uploads/Arsenal%20vs%20Borussia%20Dortmund%2024.11.2026/video.m3u8
