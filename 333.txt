@@ -3,9 +3,12 @@
 翡翠台,https://cdn.qd.je/163189.php?id=fct
 NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
 东方卫视,http://107.150.60.122/live/dfwshd.m3u8
-CCTV5,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2024078401_dlna.m3u8
-CCTV5+,http://43.152.31.17:843/hlslive-tx-cdn.ysp.cctv.cn/ysp/2024078001_dlna.m3u8
-CCTV13,http://192.151.150.154/live/cctv13hd.m3u8
+CCTV5,http://173.208.234.146/live/cctv5.m3u8?zbj
+CCTV5+,http://173.208.234.146/live/cctv5p.m3u8?zbj
+CCTV7,http://173.208.234.146/live/cctv7.m3u8?zbj
+CCTV8,http://173.208.234.146/live/cctv8.m3u8?zbj
+CCTV9,http://173.208.234.146/live/cctv9.m3u8?zbj
+CCTV13,http://173.208.234.146/live/cctv13.m3u8?zbj
 CCTV16,http://www.cdnas.asia:40090/u/y26o10f2/relay/ysp-cctv16.m3u8
 CCTV16,http://www.cdnas.asia:40090/u/y26o10f2/relay/ysp-cctv164k.m3u8
 文化精品,http://192.151.150.154/live/ysjp.m3u8
