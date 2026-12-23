@@ -1,115 +1,127 @@
-#EXTM3U
-#EXTINF:-1 group-title="未分组" ,无线新闻台
+#EXTM3U x-tvg-url="https://live.fanmingming.cn/e.xml"
+#EXTINF:-1 tvg-name="无线新闻台" tvg-logo="https://live.fanmingming.cn/tv/无线新闻台.png",无线新闻台
 https://cdn6.cc.cd/163189/wxxwt
-#EXTINF:-1 group-title="未分组" ,翡翠台
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台.png",翡翠台
 https://cdn3.indevs.in/stream/tvb/fct/
-#EXTINF:-1 group-title="未分组" ,翡翠台
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="https://live.fanmingming.cn/tv/翡翠台.png",翡翠台
 https://cdn.qd.je/163189.php?id=fct
-#EXTINF:-1 group-title="未分组" ,NOW新闻
+#EXTINF:-1 tvg-name="NOW新闻" tvg-logo="https://live.fanmingming.cn/tv/NOW新闻.png",NOW新闻
 https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
-#EXTINF:-1 group-title="未分组" ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png",东方卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
-#EXTINF:-1 group-title="未分组" ,东方卫视
+#EXTINF:-1 tvg-name="东方卫视" tvg-logo="https://live.fanmingming.cn/tv/东方卫视.png",东方卫视
 http://107.150.60.122/live/dfwshd.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV5
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://live.fanmingming.cn/tv/CCTV5.png",CCTV5
 http://173.208.234.146/live/cctv5.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV5+
+#EXTINF:-1 tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.cn/tv/CCTV5+.png",CCTV5+
 http://173.208.234.146/live/cctv5p.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV7
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://live.fanmingming.cn/tv/CCTV7.png",CCTV7
 http://173.208.234.146/live/cctv7.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV8
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://live.fanmingming.cn/tv/CCTV8.png",CCTV8
 http://173.208.234.146/live/cctv8.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV9
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://live.fanmingming.cn/tv/CCTV9.png",CCTV9
 http://173.208.234.146/live/cctv9.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV13
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://live.fanmingming.cn/tv/CCTV13.png",CCTV13
 http://173.208.234.146/live/cctv13.m3u8?zbj
-#EXTINF:-1 group-title="未分组" ,CCTV16
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png",CCTV16
 http://www.cdnas.asia:40090/u/y26o10f2/relay/ysp-cctv16.m3u8
-#EXTINF:-1 group-title="未分组" ,CCTV16
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://live.fanmingming.cn/tv/CCTV16.png",CCTV16
 http://www.cdnas.asia:40090/u/y26o10f2/relay/ysp-cctv164k.m3u8
-#EXTINF:-1 group-title="未分组" ,风云足球
+#EXTINF:-1 tvg-name="风云足球" tvg-logo="https://live.fanmingming.cn/tv/风云足球.png",风云足球
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-#EXTINF:-1 group-title="风云音乐, http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub" ,文化精品
+#EXTINF:-1 tvg-name="世界地理" tvg-logo="https://live.fanmingming.cn/tv/世界地理.png",世界地理
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="兵器科技" tvg-logo="https://live.fanmingming.cn/tv/兵器科技.png",兵器科技
+http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="风云音乐" tvg-logo="https://live.fanmingming.cn/tv/风云音乐.png",风云音乐
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="文化精品" tvg-logo="https://live.fanmingming.cn/tv/文化精品.png",文化精品
 http://192.151.150.154/live/ysjp.m3u8
-#EXTINF:-1 group-title="风云音乐, http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub" ,高尔夫网球
+#EXTINF:-1 tvg-name="高尔夫网球" tvg-logo="https://live.fanmingming.cn/tv/高尔夫网球.png",高尔夫网球
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gefwq
-#EXTINF:-1 group-title="3A" ,MyCamTV MILF
+#EXTINF:-1 tvg-name="广东珠江" tvg-logo="https://live.fanmingming.cn/tv/广东珠江.png",广东珠江
+http://cdn2.163189.xyz/live/gdzj/stream.m3u8
+#EXTINF:-1 tvg-name="广东体育" tvg-logo="https://live.fanmingming.cn/tv/广东体育.png",广东体育
+http://php.jdshipin.com/PLTV/iptv.php?id=gdty
+#EXTINF:-1 tvg-name="3A" tvg-logo="https://live.fanmingming.cn/tv/3A.png",3A
+undefined
+#EXTINF:-1 tvg-name="MyCamTV MILF" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV MILF.png",MyCamTV MILF
 http://live.mycamtv.com/milf.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Mature
+#EXTINF:-1 tvg-name="MyCamTV Mature" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Mature.png",MyCamTV Mature
 http://live.mycamtv.com/bigtits.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Arab Girls
+#EXTINF:-1 tvg-name="MyCamTV Arab Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Arab Girls.png",MyCamTV Arab Girls
 http://live.mycamtv.com/arab.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Ebony Girls
+#EXTINF:-1 tvg-name="MyCamTV Ebony Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Ebony Girls.png",MyCamTV Ebony Girls
 http://live.mycamtv.com/ebony.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Asian Girls
+#EXTINF:-1 tvg-name="MyCamTV Asian Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Asian Girls.png",MyCamTV Asian Girls
 http://live.mycamtv.com/asian.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Brunette Girls
+#EXTINF:-1 tvg-name="MyCamTV Brunette Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Brunette Girls.png",MyCamTV Brunette Girls
 http://live.mycamtv.com/brunette.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Latina Girls
+#EXTINF:-1 tvg-name="MyCamTV Latina Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Latina Girls.png",MyCamTV Latina Girls
 http://live.mycamtv.com/latina.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV White Girls
+#EXTINF:-1 tvg-name="MyCamTV White Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV White Girls.png",MyCamTV White Girls
 http://live.mycamtv.com/white.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Blonde Girls
+#EXTINF:-1 tvg-name="MyCamTV Blonde Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Blonde Girls.png",MyCamTV Blonde Girls
 http://live.mycamtv.com/blonde.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Anal
+#EXTINF:-1 tvg-name="MyCamTV Anal" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Anal.png",MyCamTV Anal
 http://live.mycamtv.com/anal.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Big Ass Girls
+#EXTINF:-1 tvg-name="MyCamTV Big Ass Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Big Ass Girls.png",MyCamTV Big Ass Girls
 http://live.mycamtv.com/bigass.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Girls Squirt
+#EXTINF:-1 tvg-name="MyCamTV Girls Squirt" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Girls Squirt.png",MyCamTV Girls Squirt
 http://live.mycamtv.com/squirt.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Big Tits Girls
+#EXTINF:-1 tvg-name="MyCamTV Big Tits Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Big Tits Girls.png",MyCamTV Big Tits Girls
 http://live.mycamtv.com/bigtits.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Skinny Girls
+#EXTINF:-1 tvg-name="MyCamTV Skinny Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Skinny Girls.png",MyCamTV Skinny Girls
 http://live.mycamtv.com/skinny.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Medium Girls
+#EXTINF:-1 tvg-name="MyCamTV Medium Girls" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Medium Girls.png",MyCamTV Medium Girls
 http://live.mycamtv.com/medium.m3u8
-#EXTINF:-1 group-title="3A" ,MyCamTV Blowjob
+#EXTINF:-1 tvg-name="MyCamTV Blowjob" tvg-logo="https://live.fanmingming.cn/tv/MyCamTV Blowjob.png",MyCamTV Blowjob
 http://live.mycamtv.com/blowjob.m3u8
-#EXTINF:-1 group-title="3A" ,Live Cams
+#EXTINF:-1 tvg-name="Live Cams" tvg-logo="https://live.fanmingming.cn/tv/Live Cams.png",Live Cams
 http://cdn.adultiptv.net/livecams.m3u8
-#EXTINF:-1 group-title="3A" ,MILF
+#EXTINF:-1 tvg-name="MILF" tvg-logo="https://live.fanmingming.cn/tv/MILF.png",MILF
 http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1 group-title="3A" ,Big Dick
+#EXTINF:-1 tvg-name="Big Dick" tvg-logo="https://live.fanmingming.cn/tv/Big Dick.png",Big Dick
 http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 group-title="3A" ,Big Tits
+#EXTINF:-1 tvg-name="Big Tits" tvg-logo="https://live.fanmingming.cn/tv/Big Tits.png",Big Tits
 http://cdn.adultiptv.net/bigtits.m3u8
-#EXTINF:-1 group-title="3A" ,Fetish
+#EXTINF:-1 tvg-name="Fetish" tvg-logo="https://live.fanmingming.cn/tv/Fetish.png",Fetish
 http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 group-title="3A" ,Pornstar
+#EXTINF:-1 tvg-name="Pornstar" tvg-logo="https://live.fanmingming.cn/tv/Pornstar.png",Pornstar
 http://cdn.adultiptv.net/pornstar.m3u8
-#EXTINF:-1 group-title="3A" ,Big Ass
+#EXTINF:-1 tvg-name="Big Ass" tvg-logo="https://live.fanmingming.cn/tv/Big Ass.png",Big Ass
 http://cdn.adultiptv.net/bigass.m3u8
-#EXTINF:-1 group-title="3A" ,Interracial
+#EXTINF:-1 tvg-name="Interracial" tvg-logo="https://live.fanmingming.cn/tv/Interracial.png",Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 group-title="3A" ,Latina
+#EXTINF:-1 tvg-name="Latina" tvg-logo="https://live.fanmingming.cn/tv/Latina.png",Latina
 http://cdn.adultiptv.net/latina.m3u8
-#EXTINF:-1 group-title="3A" ,POV
+#EXTINF:-1 tvg-name="POV" tvg-logo="https://live.fanmingming.cn/tv/POV.png",POV
 http://cdn.adultiptv.net/pov.m3u8
-#EXTINF:-1 group-title="3A" ,Blowjob
+#EXTINF:-1 tvg-name="Blowjob" tvg-logo="https://live.fanmingming.cn/tv/Blowjob.png",Blowjob
 http://cdn.adultiptv.net/blowjob.m3u8
-#EXTINF:-1 group-title="3A" ,Hardcore
+#EXTINF:-1 tvg-name="Hardcore" tvg-logo="https://live.fanmingming.cn/tv/Hardcore.png",Hardcore
 http://cdn.adultiptv.net/hardcore.m3u8
-#EXTINF:-1 group-title="3A" ,Cuckold
+#EXTINF:-1 tvg-name="Cuckold" tvg-logo="https://live.fanmingming.cn/tv/Cuckold.png",Cuckold
 http://cdn.adultiptv.net/cuckold.m3u8
-#EXTINF:-1 group-title="3A" ,Threesome
+#EXTINF:-1 tvg-name="Threesome" tvg-logo="https://live.fanmingming.cn/tv/Threesome.png",Threesome
 http://cdn.adultiptv.net/threesome.m3u8
-#EXTINF:-1 group-title="3A" ,Russian
+#EXTINF:-1 tvg-name="Russian" tvg-logo="https://live.fanmingming.cn/tv/Russian.png",Russian
 http://cdn.adultiptv.net/russian.m3u8
-#EXTINF:-1 group-title="3A" ,Lesbian
+#EXTINF:-1 tvg-name="Lesbian" tvg-logo="https://live.fanmingming.cn/tv/Lesbian.png",Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
-#EXTINF:-1 group-title="3A" ,Rough
+#EXTINF:-1 tvg-name="Rough" tvg-logo="https://live.fanmingming.cn/tv/Rough.png",Rough
 http://cdn.adultiptv.net/rough.m3u8
-#EXTINF:-1 group-title="3A" ,Gangbang
+#EXTINF:-1 tvg-name="Gangbang" tvg-logo="https://live.fanmingming.cn/tv/Gangbang.png",Gangbang
 http://cdn.adultiptv.net/gangbang.m3u8
-#EXTINF:-1 group-title="3A" ,Anal
+#EXTINF:-1 tvg-name="Anal" tvg-logo="https://live.fanmingming.cn/tv/Anal.png",Anal
 http://cdn.adultiptv.net/anal.m3u8
-#EXTINF:-1 group-title="3A" ,Compilation
+#EXTINF:-1 tvg-name="Compilation" tvg-logo="https://live.fanmingming.cn/tv/Compilation.png",Compilation
 http://cdn.adultiptv.net/compilation.m3u8
-#EXTINF:-1 group-title="3A" ,Brunette
+#EXTINF:-1 tvg-name="Brunette" tvg-logo="https://live.fanmingming.cn/tv/Brunette.png",Brunette
 http://cdn.adultiptv.net/brunette.m3u8
-#EXTINF:-1 group-title="3A" ,Blonde
+#EXTINF:-1 tvg-name="Blonde" tvg-logo="https://live.fanmingming.cn/tv/Blonde.png",Blonde
 http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 group-title="3A" ,Gay
+#EXTINF:-1 tvg-name="Gay" tvg-logo="https://live.fanmingming.cn/tv/Gay.png",Gay
 http://cdn.adultiptv.net/gay.m3u8
-#EXTINF:-1 group-title="3A" ,Asian
+#EXTINF:-1 tvg-name="Asian" tvg-logo="https://live.fanmingming.cn/tv/Asian.png",Asian
 http://cdn.adultiptv.net/asian.m3u8
